@@ -1,64 +1,24 @@
-<h1 align="center">Hi, I'm Eleazar 👋</h1>
-<p align="center">
-  Mechanical Engineering (Honors) + Computer Science @ Michigan State University<br/>
-  Motion systems • Mechatronics • Test & validation • Robotics
-</p>
+# Eleazar Asase
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/theeleazarasase/">LinkedIn</a> •
-  <a href="asaseele">Email</a> •
-  <a href="https://github.com/theeleazarasase?tab=repositories">Projects</a>
-</p>
+Mechanical Engineering (Honors), Michigan State University. Applying to robotics PhD programs for Fall 2027.
 
----
+**Research question:** how few motors does a dexterous robot hand need, and how can its mechanism and controller share the work?
 
-##  What I build
-I build **mechanical systems you can measure**: motion mechanisms, embedded sensing, and robotics prototypes with
-clear test plans and report-ready results.
+[Website](https://theeleazarasase.github.io) · [CV](https://theeleazarasase.github.io/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/theeleazarasase) · [Email](mailto:asaseele@msu.edu)
 
-## Current Focus
-- Motion quality: **SVAJ + jerk** metrics, optimization, and repeatable plots  
-- Embedded reliability: **position persistence** and recovery after power loss  
-- Soft robotics: electro-actuation prototypes and grasp testing (in progress)
+## Current work
 
----
+- **extraHand** (with Xiaobo Tan and Hamidreza Modares). A three-finger tendon-driven hand whose actuation swaps from six motors to one. An analytic screen of 4,087 motor-sharing designs, CMA-ES gait search and sampling-based MPC in MuJoCo, and a 675-trial grasp study in which compliant hands held 90–92% of grasps against 77% for a fully actuated hand. The hardware prototype is being assembled.
+- **6-DOF arm and MuJoCo digital twin** (advised by Bircan Bugdayci). The arm that will carry extraHand. Model-based compensation cut simulated tracking error from 63 mm to 0.3 mm RMS.
+- **Spartan Autonomous Robotics** (founder). A 40+ student team building Wonder 2.0, a quadruped designed in simulation before it is built.
 
-## Featured Projects
+## Earlier projects
 
-###  Geneva Jerk Optimization (OTG + SVAJ Metrics)
-Reducing vibration risk by optimizing Geneva motion profiles using jerk-based evaluation.
-- Computes position/velocity/acceleration/jerk and compares profiles
-- Generates repeatable plots and summary metrics
-- Includes assumptions, failure modes, and next experiments
+- [learn-to-walk](https://github.com/theeleazarasase/learn-to-walk): physics of robotic locomotion
+- [robot-morphology-design](https://github.com/theeleazarasase/robot-morphology-design)
+- [geneva-jerk-optimization](https://github.com/theeleazarasase/geneva-jerk-optimization): motion-profile optimization for Geneva mechanisms using SVAJ and jerk metrics
+- [mechatronic-actuator-controller](https://github.com/theeleazarasase/mechatronic-actuator-controller): an actuator controller that restores position after power loss
 
-Repo: https://github.com/theeleazarasase/geneva-jerk-optimization
+## Tools
 
-###  Mechatronic Actuator Controller
-Embedded system that remembers end-effector position after power is cut and restores state on restart.
-- Encoder reading + state tracking
-- Non-volatile save strategy + boot-time recovery logic
-- Test procedure for drift, reset edge cases, and validation
-
- Repo: https://github.com/theeleazarasase/mechatronic-actuator-controller
-
-###  Soft Robot Electro-Actuated Gripper (WIP)
-A soft robot that moves when voltage is induced and attempts a pick operation.
-- Prototype notes, materials, and actuator geometry
-- Experimental plan and metrics for grasp success and repeatability
-- Video logs and iteration history (as work progresses)
-
- Repo: https://github.com/theeleazarasase/soft-robot-electroactuated-gripper
-
----
-
-## 🧰 Tech Stack
-**Mechanical:** SolidWorks, AutoCAD, ANSYS Fluent  
-**Embedded:** Arduino, encoders, stepper drivers, sensors  
-**Software:** Python, Git/GitHub, Excel (tables/charts)
-
----
-
-## 📌 Open to
-Internships and projects in **mechatronics**, **robotics**, **test & validation**, and **mechanical design**.
-
-<p align="center"><i>Measure it. Plot it. Improve it. Make it repeatable.</i></p>
+MuJoCo, Python (NumPy), MATLAB/Simulink, Embedded C/C++ · Fusion 360, SolidWorks, ANSYS · BLDC motors and servo drives, tendon and soft actuators
