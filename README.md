@@ -1,6 +1,6 @@
 # Eleazar Asase
 
-Mechanical Engineering (Honors), Computational Data Science concentration, Michigan State University. Applying to robotics PhD programs for Fall 2027.
+Mechanical Engineering (Honors), Computational Design concentration, Michigan State University. Applying to robotics PhD programs for Fall 2027.
 
 **Research question:** how few motors does a dexterous robot hand need, and how can its mechanism and controller share the work?
 
